@@ -11,6 +11,10 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
   |   |   |   |   |  
 -- | -- | -- | -- | -- | --
   | Questions | Answers | Objective | Function | Constraint
@@ -25,7 +29,13 @@ xmlns="http://www.w3.org/TR/REC-html40">
 9 | indication before ball releases | light indicator |   | yes |  
 10 | storage of balls | 30-40 |   | yes |  
 11 | when the basket balls are empty | indicator |   | yes |  
-12 |   |   |   |   |  
+12 | what is quality of the machine? | good quality | yes |   |  
+13 | what are other expectations | good quality machine | yes |   |  
+14 | other expectations | easy to launch |   | yes |  
+15 |   | more shoots in less time |   | yes |  
+16 |   | user friendly | yes |   |  
+17 |   | asthetic pleasement | yes |   |  
+18 |   |   |   |   |  
 
 <!--EndFragment-->
 </body>
