@@ -462,6 +462,13 @@ Indication before ball release | Light indicator | Function
 Storage of balls | 30-40 | Function
 When the balls basket empty | Indicator | Function
 
+#**_****_****Problem definition****_****_**
+
+
+Design of a machine should be manual and portable ,it should be user friendly and asthetic pleasement .the machine should be under 5k budget 
+size of the machine 2ft *2ft*2ft the weight is 2kg .it should hold minimum 4-5 balls ,after shooting it should go around 1meter
+this machine is used for table tennis game .it should be easy to shooting ,it should allow players to take more shots in less time 
+
 
 
 <p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
