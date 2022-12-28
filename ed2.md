@@ -24,27 +24,9 @@ Programmable | Must have accessible control system
 _# ### **__**____function tree____**___******___
 ![image](https://user-images.githubusercontent.com/121385260/209846789-6099c3bc-779a-4d8b-bb9f-867ee89e45ab.png)
 
-
-
-
-
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-  | Activity - 3 : Morphological Chart
--- | --
-  | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-  | 1 |        |              |         |         |  
-  | 2 |        |              |         |         |  
-  | 3 |        |              |         |         |  
-  | 4 |        |              |         |   |  
-  | 5 |        |              |         |   |  
-  | 6 |        |              |         |   |  
-  | 7 |        |              |   |   |  
-  | 8 |        |              |   |   |  
-  | 9 |        |              |   |   |  
-  | 10 |       |              |   |   |  
 
 <!--EndFragment-->
 </body>
