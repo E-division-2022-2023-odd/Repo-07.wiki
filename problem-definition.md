@@ -1,12 +1,39 @@
-Problem statement
+# # # ****_Problem statement_****
 There is  a need to setup a ping pong ball machine in a sports club in hubli.
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
 
-<head>
 
+ # #**_ QUESTION AND ANSWER_**
+<head>
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+  |   |   |   |   |  
+-- | -- | -- | -- | -- | --
+  | Questions | Answers | Objective | Function | Constraint
+1 | machine should be automatic or manual? | semi automatic | yes |   |  
+2 | machine is fixed or protable? | machine is portable | yes |   |  
+3 | size of the machine? | less than 1ft |   |   | yes
+4 | cost of the machine? | less than 5k |   |   | yes
+5 | weight of the machine? | 2kg |   |   | yes
+6 | no of balls stored? | 3-4 |   |   | yes
+7 | how far the ball travel? | 1meter |   |   | yes
+8 | for which game you wish shooting machine? | table tennis |   | yes |  
+9 | indication before ball releases? | yes |   | yes |  
+10 | strorage of balls? | 4-5 |   |   | yes
+11 | when the basket balls are empty it should be indicate? | yes |   | yes |  
+12 | what are other expectations | good quality machine | yes |   |  
+13 |   | easy to shoot |   | yes |  
+14 |   | user friendly | yes |   |  
+15 |   | asthetic pleasement | yes |   |  
+
+<!--EndFragment-->
+</body>
+</html>
 <meta name=ProgId content=Word.Document>
 <meta name=Generator content="Microsoft Word 12">
 <meta name=Originator content="Microsoft Word 12">
@@ -444,7 +471,7 @@ table.MsoTableGrid
 
 <p class=MsoNormal><b><span style='font-size:22.0pt;line-height:120%'>Objectives<o:p></o:p></span></b></p>
 
-
+___**## # objectives**___
 
 Sl no | Objectives
 -- | --
