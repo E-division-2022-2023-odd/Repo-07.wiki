@@ -1,11 +1,11 @@
-# # # ****_Problem statement_****
+# Problem statement
 There is  a need to setup a ping pong ball machine in a sports club in hubli.
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
 
-Question and answer
+# Question and answer
 <head>
 <html>
 <body>
@@ -470,7 +470,7 @@ table.MsoTableGrid
 
 <p class=MsoNormal><b><span style='font-size:22.0pt;line-height:120%'>Objectives<o:p></o:p></span></b></p>
 
-___**## # objectives**___
+ ## objectives
 
 Sl no | Objectives
 -- | --
@@ -946,8 +946,9 @@ table.MsoTableGrid
 <body lang=EN-US style='tab-interval:.5in'>
 <!--StartFragment-->
 
-<p class=MsoNormal><span style='font-size:16.0pt;line-height:120%'>Problem definition
-1.1<o:p></o:p></span></p>
+<p class=MsoNormal><span style='font-size:16.0pt;line-height:120%'>
+## Problem definition1.1
+<o:p></o:p></span></p>
 
 <p class=MsoNormal><span style='font-size:16.0pt;line-height:120%'>There is a
 need to setup a ping pong ball machine in sports club in hubli which must be
@@ -958,7 +959,7 @@ the ball.<o:p></o:p></span></p>
 <p class=MsoNormal><b><span style='font-size:20.0pt;line-height:120%'><span
 style='mso-spacerun:yes'> </span>Functions<o:p></o:p></span></b></p>
 
-
+## functins
 
 sl no. | functions
 -- | --
@@ -1553,7 +1554,7 @@ be easy to shoot it requires for table tennis game<o:p></o:p></span></p>
 
 <p class=MsoTitle><span style='font-size:28.0pt'>constrains<o:p></o:p></span></p>
 
-
+## constraints
 
 Sl no. | constrains
 -- | --
@@ -1570,6 +1571,6 @@ Sl no. | constrains
 
 </html>
 
-# # _**Problem definition **_1.3
+## Problem definition 1.3
 
 There is a need to setup a ping pong ball machine in sports club in hubli which must be semiautomatic,portable and user friendly . it should be aesthetic pleasement it should alert player before shoot and sense the ball.The ping pong ball machine size should be of less than 1 ft and should weight less than 2kg.The cost of manufacturing must be within 3000 RS.It can store within 4-5 balls ,shoots around 1 meter 
