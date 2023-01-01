@@ -1,7 +1,8 @@
 # FUNCTION TREE
 
+![image](https://user-images.githubusercontent.com/121385260/210180500-defc4500-9647-4339-a45f-e34c76324428.png)
 
-![image](https://user-images.githubusercontent.com/121385260/210046523-d6fdd509-6af0-4438-b30d-36145dc2728e.png)
+
 
 # MORPHOLOGY CHART
 
