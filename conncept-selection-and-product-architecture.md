@@ -24,7 +24,8 @@
 
 ## SELECTED DESIGN
 
-![WhatsApp Image 2023-01-12 at 10 28 27 PM](https://user-images.githubusercontent.com/121385260/212462361-435d508c-c6cb-44e0-9f29-df71e8a67c0d.jpeg)
+![WhatsApp Image 2023-01-12 at 10 28 27 PM](https://user-images.githubusercontent.com/121385260/212462413-011e23ad-d759-4724-84ae-9501bbf2df91.jpeg)
+
 
 
 
